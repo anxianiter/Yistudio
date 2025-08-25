@@ -1,0 +1,51 @@
+site_name: 逸工作室
+site_author: YiStudio Team
+
+nav:
+  - 简介: index.md
+
+# 以下目录选择性开放
+  - 比赛相关:
+    - 算法竞赛介绍: DepartmentInfo/AlgorithmIntro.md
+    - 软件开发介绍: DepartmentInfo/SoftwareDevInfo.md
+#    - 训练手册: DepartmentInfo/train.md
+#  - 通知公告:
+#    - 纳新公告: notice/new_in.md
+  - 更多:
+      - info: notice/other.md
+
+
+theme:
+  name: 'material'
+  static_templates:
+    - 404.html
+  language: 'zh'
+  palette:
+    # Palette toggle for light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      accent: red
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to light mode
+  include_search_page: false
+  search_index_only: true
+  favicon: 'favicon.ico'
+  icon:
+#    logo: 'docs/img/工作室logo (1).svg'
+  features:
+    - navigation.tabs
+    - navigation.instant
+  font:
+    text: 'Fira Sans'
+    code: 'Fira Mono'
